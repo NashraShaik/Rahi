@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Happy Birthday💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Floating Background Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="typewriter" id="typewriter">Happy Birthday Love Of My Life 💕</h1>
+            <p class="subtitle fade-in">Today is all about celebrating you and the joy you bring to my life</p>
+            <!-- <div class="floating-hearts">
+                <div class="heart">❤️</div>
+                <div class="heart">💖</div>
+                <div class="heart">💕</div>
+                <div class="heart">💗</div>
+                <div class="heart">❤️</div>
+            </div> -->
+            <button class="cta-button" onclick="scrollToSection('gallery')">
+                Start the Celebration 🎉
+            </button>
+        </div>
+        <!-- <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div> -->
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h4 class="section-title">Chapters I wanna Complete With You</h4>
+            <div class="gallery-grid">
+                <div class="photo-card" data-aos="fade-up" data-delay="100">
+                    <div class="photo-container">
+                        <img src="https://i.pinimg.com/736x/cb/ac/c7/cbacc72f13585614f992470eb1b809bd.jpg"
+                            alt="Beautiful moment">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Marrying you — I want a day where the world pauses, my hand finds yours, and forever quietly begins with “I do.”</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="200">
+                    <div class="photo-container">
+                        <img src="https://i.pinimg.com/736x/28/c1/df/28c1df523fb64b7374587ab73235369e.jpg"
+                            alt="Sweet memory">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Going Umrah together — Side by side in the holiest place, praying not just for ourselves, but for a love blessed in every step.</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="300">
+                    <div class="photo-container">
+                        <img src="https://i.pinimg.com/736x/07/df/62/07df628436c7c7cdb48686c94deccd7c.jpg"
+                            alt="Happy times">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Adventures Together & Making Memories — In simple kitchens and stolen laughs, I want to build a life where love is seasoned into every moment.</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="400">
+                    <div class="photo-container">
+                        <img src="https://i.pinimg.com/736x/f9/39/91/f93991159da20a133d9f50dded746b5c.jpg"
+                            alt="Love moment">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Cute Baby Girl — I dream of a little girl with your smile, raised by our patience, prayers, and endless affection.</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="500">
+                    <div class="photo-container">
+                        <img src="https://i.pinimg.com/736x/c9/f3/99/c9f3992671ef43cf502fe869dd663c42.jpg"
+                            alt="Beautiful day">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Growing Old Together — When time softens us and hair turns silver, I still want to find home in your eyes.</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="600">
+                    <div class="photo-container">
+                        <img src="https://i.pinimg.com/736x/2b/f6/57/2bf6577a11fbc6dd8adeaf99be4f51b8.jpg"
+                            alt="Romantic moment">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">MINE - Forever and Always</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Message Section -->
+    <section class="message-section" id="message">
+        <div class="container">
+            <div class="message-card">
+                <h2 class="message-title">Special Message</h2>
+                <div class="message-content">
+                    <p class="message-text fade-in-text">
+                        I am a moody girl with many mood swings, and I know you handle me with patience and kindness. 
+                        I know you don't express much, but your efforts are always enough for me. 
+                        I pray Allah rewards you for every silent sacrifice you make and gives you sabr with me
+                        and puts barakah in our bond.I want to be your peace when your heart feels heavy,
+                        and I want to be the one you turn to when you say, "I need my wife."
+                    </p>
+                    <p class="message-text fade-in-text">
+                        I promise to stand by you in both ease and hardship & 
+                        I'll always be adventurous, never let you feel bored of me.
+                    </p>
+                    <p class="message-text fade-in-text">
+                        I crave you always, baby. I'll stop loving you when Tom eats Jerry,
+                        when a battery hits 101%, when fake flowers die, when time hits 25,
+                        and when it's February 30. Until then, my heart is yours Mera Bachaa
+                    </p>
+                    <p class="message-text fade-in-text">
+                        Be cringe with me, hold my hand even in public. Make fun of me, annoy me, 
+                        tease me, and be obsessed with me. 
+                        I'm not the girl who'll give you butterflies-I'm the woman who'll give you headaches.
+                    </p>
+                    <p class="message-text fade-in-text">
+                        Woh mohabbat hi kya jo takleef na de.
+                        You will always be my pasandida purush, my one and only pookie
+                    </p>
+                    <p class="message-text fade-in-text">
+                        I'll fight the world for you, but also fight with you over the smallest things. 
+                        I'll annoy you, test your patience, steal your hoodies, and still expect you to
+                        choose me every single day. Love me on my bad days, hold me tighter on my worst days, 
+                        and never let go-even when I pretend I want space. Because no matter how moody I get,
+                        my heart will always choose you.
+                    </p>
+                     <p class="message-text fade-in-text">
+                        Inshallah, our future will be bright-with love rooted in imaan, understanding, and mercy.
+                        Ya Allah, keep us united in halal, protect us from nazar, forgive our shortcomings, 
+                        and grant us a marriage filled with rahmah, sakinah, and mawaddah-until Jannah, Ameen.
+                    </p>
+                    <p class="message-signature fade-in-text">
+                        Happy Birthday, my love! I'm marrying the best man in the world - it's you RAHI💗
+                    </p>
+                </div>
+                <!-- <div class="message-hearts">
+                    <span class="heart-animation">💖</span>
+                    <span class="heart-animation">💕</span>
+                    <span class="heart-animation">💗</span>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p> Thankkk youuu soo muchhh forrr beinggg mosttt beautifulll parttt offf myyy lifeee</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
